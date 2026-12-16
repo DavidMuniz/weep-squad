@@ -1,0 +1,12 @@
+## The team
+
+- **Name:**
+- **What it does, in one sentence:**
+- **Who it is for:**
+
+## Checklist
+
+- [ ] Exported from Weep (no repository path, no key in the file)
+- [ ] Added to `mochis/index.json` with a description in English
+- [ ] `python3 scripts/check.py` passes
+- [ ] Each Mochi's instructions only ask for what its name and the description say

@@ -39,3 +39,9 @@ is posted, pushed or closed without your click. A code Mochi works on the reposi
   meant to collect someone's data or reach a service the description doesn't name.
 - Every pull request is read by a person before it is merged. Weep reads the teams from this
   repository's `main` branch, so what is merged here reaches everyone's Weep.
+
+## License
+
+Everything here is released under [CC0 1.0](LICENSE), in the public domain: anyone can import, change
+and share these teams, Weep included, with no credit required. By opening a pull request, you agree
+to release what you send under CC0 too.
